@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageTransition from '@/components/PageTransition';
 import { Toaster } from 'react-hot-toast';
+import Script from 'next/script';
 
 
 const sans = DM_Sans({
@@ -57,6 +58,14 @@ export default function RootLayout({ children }) {
             }}
           />
         </AuthProvider>
+        <Script
+          src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"
+          strategy="afterInteractive"
+        />
+        <Script
+          src="https://files.bpcontent.cloud/2026/10/17/07/20261017071134-HXY7RJ87.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
