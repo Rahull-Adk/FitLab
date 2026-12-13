@@ -30,8 +30,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
+     <script async src="https://cortex-rjl5.onrender.com/widget.js" data-widget-id="w_pub_2b62ec73b11c6f2fd0ae8f6db312adf01644585c8100b3d7"></script>
       <body className="bg-paper font-sans text-ink-900">
-       <script async src="http://localhost:5203/widget.js" data-widget-id="w_pub_2b62ec73b11c6f2fd0ae8f6db312adf01644585c8100b3d7"></script>
+      
         <script
           dangerouslySetInnerHTML={{
             __html: "document.documentElement.classList.add('motion-ready')",
@@ -58,14 +59,7 @@ export default function RootLayout({ children }) {
             }}
           />
         </AuthProvider>
-        <Script
-          src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"
-          strategy="afterInteractive"
-        />
-        <Script
-          src="https://files.bpcontent.cloud/2026/10/17/07/20261017071134-HXY7RJ87.js"
-          strategy="afterInteractive"
-        />
+        
       </body>
     </html>
   );
