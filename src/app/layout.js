@@ -30,7 +30,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
- <script async src="http://localhost:5203/widget.js" data-widget-id="w_pub_366ba39ef4af526844269baae1b4258c58710c8fed34999d"></script>
+      <script async src="https://cortex-rjl5.onrender.com/widget.js" data-widget-id="w_pub_2b62ec73b11c6f2fd0ae8f6db312adf01644585c8100b3d7"></script>
       <body className="bg-paper font-sans text-ink-900">
       
         <script
